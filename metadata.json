@@ -1,0 +1,5 @@
+{
+  "name": "Scholara - All-in-One School Management",
+  "description": "A comprehensive school management platform integrating student tracking, attendance, assignments via Google Classroom, communication through Google Chat, and grading with PowerSchool. An AI assistant, powered by Gemini, helps users navigate the app and find information.",
+  "requestFramePermissions": []
+}
